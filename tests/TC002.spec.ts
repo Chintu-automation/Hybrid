@@ -8,4 +8,5 @@ test("hybrid",async({page})=>{
     await obj.login();
     await obj.addemp();
     await obj.logout();
+    console.log("executing from github actions");
 });
